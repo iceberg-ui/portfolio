@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>David's Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <nav>
+      <h1 class="logo">David</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <img src="profile.jpg" alt="David's Picture" class="hero-img">
+    <h2>Hi, I'm David 👋</h2>
+    <p>Junior SOC Analyst & Web Developer</p>
+    <a href="#projects" class="btn">View My Projects</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a junior SOC analyst and web developer passionate about cybersecurity, 
+      modern web design, and building functional applications. I enjoy solving 
+      problems, learning new technologies, and creating digital experiences.
+    </p>
+    <ul class="skills">
+      <li>🔐 SOC Analyst</li>
+      <li>💻 Web Development</li>
+      <li>🎨 Web Design</li>
+    </ul>
+  </section>
+
+ 
+  <!-- Credentials Section -->
+<section id="credentials" class="credentials">
+  <h2>My Credentials</h2>
+  <div class="credentials-container">
+
+    <!-- Cybersecurity Skills -->
+    <div class="credential-card">
+      <h3>🛡 Cybersecurity Skills</h3>
+      <ul>
+        <li>SOC Monitoring & Threat Analysis</li>
+        <li>Incident Response & Log Analysis</li>
+        <li>SIEM (Splunk, Elastic, Security Onion)</li>
+        <li>Network Security & Wireshark</li>
+      </ul>
+    </div>
+
+    <!-- Web Development Skills -->
+    <div class="credential-card">
+      <h3>💻 Web Development & Programming</h3>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Python (Data Analysis & Automation)</li>
+        <li>Responsive Web Design</li>
+        <li>Version Control (Git & GitHub)</li>
+      </ul>
+    </div>
+
+    <!-- Certifications -->
+    <div class="credential-card">
+      <h3>📜 Certifications</h3>
+      <ul>
+        <li>
+          <a href="https://www.credly.com/badges/your-aws-badge-link" target="_blank">
+            AWS Certified Cloud Practitioner
+          </a>
+        </li>
+        <li>
+          <a href="https://www.credly.com/badges/your-ibm-badge-link" target="_blank">
+            IBM Data Analytics Certificate
+          </a>
+        </li>
+        <li>
+          <a href="https://www.freecodecamp.org/certification/your-username/responsive-web-design" target="_blank">
+            FreeCodeCamp Responsive Web Design
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Tools & Platforms -->
+    <div class="credential-card">
+      <h3>⚡ Tools & Platforms</h3>
+      <ul>
+        <li>Linux (Ubuntu, Kali)</li>
+        <li>Wireshark</li>
+        <li>Git & GitHub</li>
+        <li>Cloud (AWS, Azure basics)</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+
+      <div class="project-card">
+        <h3>Password Strength Checker</h3>
+        <p>A simple app that checks password complexity and gives feedback.</p>
+        <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+        <a href="https://yourusername.github.io/password-checker" target="_blank">Live Demo</a> |
+        <a href="https://github.com/yourusername/password-checker" target="_blank">Source Code</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Log Analyzer</h3>
+        <p>A Python script that analyzes server logs and flags suspicious activity.</p>
+        <p><strong>Tech:</strong> Python</p>
+        <a href="#" target="_blank">Live Demo</a> |
+        <a href="https://github.com/yourusername/log-analyzer" target="_blank">Source Code</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>This very site showcasing my projects and skills.</p>
+        <p><strong>Tech:</strong> HTML, CSS, JS</p>
+        <a href="https://yourusername.github.io" target="_blank">Live Demo</a> |
+        <a href="https://github.com/yourusername/portfolio" target="_blank">Source Code</a>
+      </div>
+
+    </div>
+  </section>
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Have a question or want to work together? Fill out the form below 👇</p>
+
+    <form action="https://formspree.io/f/xeolyjze" method="POST" class="contact-form">
+      <label for="name">Your Name</label>
+      <input type="text" name="name" id="name" required>
+
+      <label for="email">Your Email</label>
+      <input type="email" name="_replyto" id="email" required>
+
+      <label for="message">Your Message</label>
+      <textarea name="message" id="message" rows="5" required></textarea>
+
+      <input type="hidden" name="_subject" value="New portfolio contact!">
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 David | Built with 💻 & ☕</p>
+    <div class="socials">
+      <a href="https://github.com/yourusername" target="_blank">GitHub</a> |
+      <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a> |
+      <a href="mailto:josedavidndong529@gmail.com">Email</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
